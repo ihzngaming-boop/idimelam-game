@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090912">
+<title>IDI MELAM — Enter the Arena</title>
+<meta name="description" content="IDI MELAM is a free Kerala-inspired 2D fighting game. Download for Android or play in your browser.">
+<link rel="icon" href="logo.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#090912;--panel:#111322;--muted:#a7abc0;--white:#f8f8ff;--orange:#ff7138;--pink:#f04478;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% -15%,#64234b66,transparent 48%),radial-gradient(ellipse at 95% 45%,#173c6a33,transparent 38%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px}.brand img{width:42px;height:42px;border-radius:12px;object-fit:cover}.brand span{font-family:"Barlow Condensed",sans-serif;font-size:25px}
+.navlinks{display:flex;gap:28px;color:#c5c7d7;font-size:13px;font-weight:600}.navlinks a:hover{color:white}
+.navbtn{border:1px solid #ffffff30;border-radius:30px;padding:11px 18px;font-size:12px;font-weight:800}
+.hero{min-height:610px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:36px;padding:65px 0 58px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ffad8d;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#ff7138;box-shadow:0 0 14px #ff7138}
+h1{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(68px,10vw,126px);line-height:.82;letter-spacing:1px;margin:22px 0 18px;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--orange);text-shadow:0 8px 50px #ff713855}
+.lead{max-width:520px;color:#b9bbce;font-size:16px;line-height:1.8;margin:0 0 28px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;border-radius:9px;font-size:13px;font-weight:900;letter-spacing:.4px;transition:.2s}
+.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(100deg,var(--orange),var(--pink));box-shadow:0 12px 34px #f0447840}.secondary{border:1px solid #ffffff35;background:#ffffff08}
+.subnote{font-size:11px;color:#8d91a8;margin-top:15px}
+.art{position:relative;display:flex;justify-content:center;align-items:center;min-height:420px}
+.art:before{content:"";position:absolute;width:min(410px,90%);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#ff71382b,#d52b7b18);filter:blur(2px);border:1px solid #ff9a5b35;box-shadow:0 0 100px #f0447820}
+.art img{position:relative;width:min(330px,78%);aspect-ratio:1;object-fit:cover;border-radius:26%;box-shadow:0 25px 80px #000b,0 0 55px #ff713833;transform:rotate(-4deg)}
+.stamp{position:absolute;right:2%;bottom:12%;background:#161827;border:1px solid #ffffff25;padding:14px 17px;border-radius:12px;box-shadow:0 14px 40px #0008;transform:rotate(4deg)}.stamp b{display:block;font-family:"Barlow Condensed";font-size:26px;color:#ff9a68}.stamp small{color:#b9bbce;font-size:9px;letter-spacing:1.5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;background:#ffffff06;margin:0 0 85px}.stat{text-align:center;padding:22px 10px}.stat+.stat{border-left:1px solid var(--line)}.stat b{display:block;font-family:"Barlow Condensed";font-size:34px;color:#ff9668}.stat span{font-size:10px;color:#9ea2b8;letter-spacing:1.4px;font-weight:800}
+.section{padding:35px 0 80px}.section-head{text-align:center;margin-bottom:32px}.kicker{font-size:10px;color:#ff9668;letter-spacing:2px;font-weight:900}.section h2{font-family:"Barlow Condensed";font-size:48px;text-transform:uppercase;margin:9px 0}.section-head p{color:var(--muted);font-size:13px;line-height:1.7}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.feature{background:linear-gradient(145deg,#171a2b,#10121e);border:1px solid var(--line);border-radius:13px;padding:22px 18px;min-height:160px}.ico{font-size:24px;margin-bottom:15px}.feature h3{font-size:13px;margin:0 0 8px}.feature p{font-size:11px;line-height:1.7;color:#a7abc0;margin:0}
+.download{margin:10px 0 85px;padding:36px;border-radius:18px;border:1px solid #ff895b55;background:linear-gradient(110deg,#311a2c,#171a2a 70%);display:flex;align-items:center;justify-content:space-between;gap:24px}.download h2{font-family:"Barlow Condensed";font-size:42px;margin:0 0 6px}.download p{font-size:12px;color:#c2c3d1;margin:0}.dlright{text-align:center;min-width:210px}.dlright .btn{width:100%}.dlright small{display:block;color:#a7abc0;font-size:10px;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:25px 0 35px;color:#777d96;font-size:10px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.wrap{width:min(100% - 30px,560px)}.navlinks{display:none}.hero{grid-template-columns:1fr;padding:55px 0 45px;gap:10px;text-align:center}.lead{margin-left:auto;margin-right:auto}.actions{justify-content:center}.art{min-height:310px;grid-row:1}.art img{width:230px}.stamp{right:3%;bottom:7%}h1{font-size:76px}.stats{margin-bottom:55px}.features{grid-template-columns:repeat(2,1fr)}.download{padding:26px 20px;flex-direction:column;text-align:center}.dlright{width:100%}.section{padding-bottom:55px}footer{flex-direction:column;text-align:center}}
+@media(max-width:380px){.features{grid-template-columns:1fr}.btn{width:100%}.actions{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <a class="brand" href="#"><img src="logo.png" alt="IDI MELAM"><span>IDI MELAM</span></a>
+ <div class="navlinks"><a href="#about">ABOUT</a><a href="#features">FEATURES</a><a href="#download">DOWNLOAD</a></div>
+ <a class="navbtn" href="#download">GET THE GAME ↗</a>
+</nav>
+<main>
+<section class="hero" id="about">
+ <div>
+  <div class="eyebrow"><i class="dot"></i> KERALA-INSPIRED FIGHTING GAME</div>
+  <h1>ENTER THE<br><em>ARENA.</em></h1>
+  <p class="lead">Bring the energy. Pick your fighter. Step into the arena. IDI MELAM is a free 2D fighting game inspired by Kerala's colour, culture and festive spirit.</p>
+  <div class="actions">
+   <a class="btn primary" href="idimelam_1.apk" download>⬇ DOWNLOAD FOR ANDROID</a>
+   <a class="btn secondary" href="game.html">▶ PLAY IN BROWSER</a>
+  </div>
+  <div class="subnote">FREE TO PLAY · ANDROID APK · BROWSER VERSION</div>
+ </div>
+ <div class="art"><img src="logo.png" alt="IDI MELAM game artwork"><div class="stamp"><b>ഇടി മേളം!</b><small>LET THE BATTLE BEGIN</small></div></div>
+</section>
+<div class="stats">
+ <div class="stat"><b>6</b><span>FIGHTERS</span></div><div class="stat"><b>7</b><span>ARENAS</span></div><div class="stat"><b>2P</b><span>ONLINE MODE</span></div>
+</div>
+<section class="section" id="features">
+ <div class="section-head"><div class="kicker">WHAT'S INSIDE</div><h2>BUILT FOR THE BATTLE</h2><p>Choose your fighter and discover the world of IDI MELAM.</p></div>
+ <div class="features">
+  <article class="feature"><div class="ico">🥊</div><h3>6 UNIQUE FIGHTERS</h3><p>Choose from six characters, each with their own special power.</p></article>
+  <article class="feature"><div class="ico">🌴</div><h3>7 DISTINCT STAGES</h3><p>Battle across Kerala-inspired locations and a festive snowy stage.</p></article>
+  <article class="feature"><div class="ico">🌐</div><h3>ONLINE 2-PLAYER</h3><p>Create a room with a code and challenge a friend online.</p></article>
+  <article class="feature"><div class="ico">🏆</div><h3>COINS & LEVELS</h3><p>Earn coins and XP as you play and unlock more fighters.</p></article>
+ </div>
+</section>
+<section class="download" id="download">
+ <div><div class="kicker">READY TO PLAY?</div><h2>YOUR FIGHT STARTS HERE.</h2><p>Download the Android APK or jump straight into the browser game.</p></div>
+ <div class="dlright"><a class="btn primary" href="idimelam_1.apk" download>⬇ DOWNLOAD APK</a><small>Android installation file · Free</small></div>
+</section>
+</main>
+<footer><span>© IDI MELAM · WIGGLE FRAMES STUDIO</span><span>MADE WITH CLAUDE AI · PLAY FAIR. HAVE FUN.</span></footer>
+</div>
+</body></html>
